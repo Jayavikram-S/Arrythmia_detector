@@ -7,8 +7,9 @@ from datetime import datetime
 # CONFIGURATION
 # =========================
 class Config:
-    # Data settings
-    DATA_DIR = "./mitdb"
+    # Data settings - Use absolute path based on script location
+    _BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    DATA_DIR = os.path.join(_BASE_DIR, "mitdb", "mit-bih-arrhythmia-database-1.0.0", "mit-bih-arrhythmia-database-1.0.0")
     MODEL_PATH = "arrhythmia_model.keras"
     HISTORY_PATH = "training_history.json"
     

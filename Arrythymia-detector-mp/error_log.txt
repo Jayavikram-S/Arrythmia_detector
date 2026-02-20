@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "E:\mini project\Jeyasankar-R-Arrythymia-detector-mp1\Arrythymia-detector-mp\main.py", line 638, in main
+    model, X_test, y_test, meta_test = trainer.train()
+                                       ^^^^^^^^^^^^^^^
+  File "E:\mini project\Jeyasankar-R-Arrythymia-detector-mp1\Arrythymia-detector-mp\system_core.py", line 126, in train
+    X_train_idx, X_test_idx, y_train, y_test = train_test_split(
+                                               ^^^^^^^^^^^^^^^^^
+  File "E:\mini project\Jeyasankar-R-Arrythymia-detector-mp1\venv\Lib\site-packages\sklearn\utils\_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\mini project\Jeyasankar-R-Arrythymia-detector-mp1\venv\Lib\site-packages\sklearn\model_selection\_split.py", line 2945, in train_test_split
+    train, test = next(cv.split(X=arrays[0], y=stratify))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\mini project\Jeyasankar-R-Arrythymia-detector-mp1\venv\Lib\site-packages\sklearn\model_selection\_split.py", line 1928, in split
+    for train, test in self._iter_indices(X, y, groups):
+  File "E:\mini project\Jeyasankar-R-Arrythymia-detector-mp1\venv\Lib\site-packages\sklearn\model_selection\_split.py", line 2346, in _iter_indices
+    raise ValueError(
+ValueError: The least populated classes in y have only 1 member, which is too few. The minimum number of groups for any class cannot be less than 2. Classes with too few members are: [2]
